@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="theme-color" content="#f6f2e9">
+  <title>Milano — личный путеводитель</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <a class="wordmark" href="./" id="home">MILANO<span> / </span>27</a>
+      <button id="lock" class="quiet" type="button" hidden>Закрыть доступ</button>
+    </header>
+    <section id="gate" class="gate">
+      <div class="gate-art" aria-hidden="true"><div class="monogram">M</div></div>
+      <div class="gate-copy">
+        <p class="eyebrow">ПЕРСОНАЛЬНЫЙ ПУТЕВОДИТЕЛЬ</p>
+        <h1>Milano.<br><em>Solo per te.</em></h1>
+        <p>Открой ссылку из сертификата или введи свой секретный ключ.</p>
+        <form id="unlock-form">
+          <label for="key">Ключ доступа</label>
+          <div class="key-row">
+            <input id="key" type="password" placeholder="Секретный ключ" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+            <button type="submit" class="primary">Открыть</button>
+          </div>
+          <p id="gate-message" class="message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+    <section id="guide" hidden>
+      <section class="hero">
+        <div class="hero-copy">
+          <p id="trip-dates" class="eyebrow"></p>
+          <h1 id="trip-title"></h1>
+          <p id="trip-subtitle" class="hero-subtitle"></p>
+        </div>
+        <div class="hero-mark" aria-hidden="true">M<span>.</span></div>
+      </section>
+      <section class="directory" aria-labelledby="directory-title">
+        <div class="section-top">
+          <div><p class="eyebrow">ТВОЙ МИЛАН</p><h2 id="directory-title">Куда пойти</h2></div>
+          <label class="search-label"><span>Поиск</span><input id="search" type="search" placeholder="Место, адрес, событие"></label>
+        </div>
+        <nav id="categories" class="tabs" aria-label="Разделы путеводителя"></nav>
+        <p id="results-label" class="results" role="status" aria-live="polite"></p>
+        <div id="cards" class="cards"></div>
+      </section>
+      <footer><span id="updated"></span><span>Buon viaggio!</span></footer>
+    </section>
+  </main>
+</body>
+</html>
